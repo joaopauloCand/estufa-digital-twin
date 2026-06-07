@@ -3,3 +3,4 @@ pandas
 scikit-learn 
 joblib
 python-dotenv
+elasticsearch == 8.13.0
